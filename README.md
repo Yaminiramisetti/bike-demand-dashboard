@@ -23,6 +23,7 @@ understanding bike rental demand.
 - notebooks: Data analysis
 - src: Python programs
 - docs: Project documentation
+<<<<<<< HEAD
 ## Chronological Model Validation
 
 The Random Forest model was additionally evaluated
@@ -36,3 +37,5 @@ using a chronological 80/20 train-test split.
 
 This evaluation checks model performance on later
 records that were not used during training.
+=======
+>>>>>>> origin/main
