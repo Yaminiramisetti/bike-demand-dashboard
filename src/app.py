@@ -388,8 +388,21 @@ st.subheader("Enter Details to Predict Bike Demand")
 col1, col2 = st.columns(2)
 
 with col1:
-    season = st.selectbox("Season", [1, 2, 3, 4])
-    year = st.selectbox("Year", [0, 1])
+    season_names={"spring":1,
+                  "summer":2,
+                  "fall":3,
+                  "winter":4}
+    selected_season  = st.selectbox("season",["spring","summer","fall","winter"])
+    season =season_names[selected_season]
+    
+
+    year_names = {  
+    "2011": 0,
+    "2012": 1}
+    selected_year = st.selectbox(
+    "Year",
+    ["2011", "2012"])
+    year = year_names[selected_year]
     month = st.slider("Month", 1, 12, 6)
     hour = st.slider("Hour", 0, 23, 12)
     holiday = st.selectbox("Holiday", [0, 1])
